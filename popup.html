@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>背景设置</title>
+  <style>
+    body {
+      width: 250px;
+      padding: 10px;
+      font-family: sans-serif;
+    }
+    h3 {
+      margin-top: 0;
+    }
+    .control-group {
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h3>自定义背景</h3>
+
+  <div class="control-group">
+    <label for="imageInput">选择背景图片:</label>
+    <input type="file" id="imageInput" accept="image/*">
+  </div>
+
+  <div class="control-group">
+    <label for="opacitySlider">透明度:</label>
+    <input type="range" id="opacitySlider" min="0" max="1" step="0.05" value="0.2">
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

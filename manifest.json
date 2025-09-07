@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "网页背景替换工具",
+  "version": "1.0",
+  "description": "一个可以自定义网页背景图片和透明度的插件。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
